@@ -1,0 +1,8 @@
+streamlit
+langchain-core
+langchain-google-genai
+pydantic
+pandas
+python-docx
+pypdf
+python-dotenv
